@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Artzans | Controle de Ponto</title>
+  <link rel="stylesheet" href="./styles/main.css"/>
+</head>
+<body>
+
+  <!-- Vídeo de fundo -->
+  <video class="bg-video" autoplay loop muted playsinline>
+    <source src="./assests/video.mp4" type="video/mp4">
+  </video>
+
+  <!-- CARD -->
+  <main class="container" role="main">
+    <article class="card">
+      <header class="card-header">
+        <div class="brand-block">
+          <div class="logo-shell">
+            <img src="./assests/logo.jpeg" alt="" class="logo"/>
+          </div>
+          <div>
+            <h1 class="brand-name">Artzans</h1>
+            <p class="brand-sub">Controle de Ponto Sustentável</p>
+          </div>
+        </div>
+        <div class="clock-block" aria-live="polite" aria-atomic="true">
+          <p id="relogio" class="relogio">--:--:--</p>
+          <p id="data-hoje" class="data-hoje">--/--/----</p>
+        </div>
+      </header>
+
+      <div class="divider"></div>
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="nome">Nome completo</label>
+          <div class="input-wrap">
+            <svg class="field-icon" width="15" height="15" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path d="M10 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm-7 9a7 7 0 1 1 14 0H3z"/>
+            </svg>
+            <input id="nome" type="text" autocomplete="name" placeholder="Digite seu nome" aria-required="true"/>
+          </div>
+        </div>
+        <div class="field">
+          <label for="uniforme">Uniforme</label>
+          <div class="input-wrap">
+            <svg class="field-icon" width="15" height="15" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            <select id="uniforme" aria-required="true">
+              <option value="">Selecione</option>
+              <option value="Sim">Sim, estou uniformizado</option>
+              <option value="Não">Não estou</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <button id="btn" class="btn" type="button">
+        <span class="btn__spinner" aria-hidden="true"></span>
+        <svg class="btn-icon" width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+        </svg>
+        <span class="btn__text">Registrar Ponto</span>
+      </button>
+
+      <div id="msg" class="msg" role="alert" aria-live="assertive"></div>
+
+      <footer class="card-footer">
+        <svg width="11" height="11" viewBox="0 0 16 16" fill="currentColor" class="footer-icon" aria-hidden="true">
+          <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+          <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+        </svg>
+        Horário registrado automaticamente ao enviar
+      </footer>
+    </article>
+  </main>
+
+  <script src="./scripts/main.js"></script>
+</body>
+</html>
